@@ -1,0 +1,6 @@
+{
+  "name": "ParkGrid",
+  "description": "Smart Parking Reservation System with driver booking portal, availability checking, administrator approval console, and interactive system flowchart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
